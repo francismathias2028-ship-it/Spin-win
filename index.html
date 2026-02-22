@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instant Loan Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Quick Loan Service</h1>
+    <p class="subtitle">Apply now and get funds instantly</p>
+
+    <div class="card">
+
+        <form id="loanForm">
+            
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="07XXXXXXXX" required>
+
+            <label>Loan Amount (KES 1,000 - 100,000)</label>
+            <input type="number" id="amount" min="1000" max="100000" required>
+
+            <label>Interest Rate</label>
+            <select id="interest">
+                <option value="6">6%</option>
+                <option value="8">8%</option>
+                <option value="10">10%</option>
+            </select>
+
+            <div class="result">
+                <p>Total Repayment: <strong id="repayment">KES 0</strong></p>
+            </div>
+
+            <button type="button" onclick="calculateLoan()">Calculate</button>
+            <button type="submit">Apply Now</button>
+
+        </form>
+
+    </div>
+
+    <a href="https://wa.me/254705414433" class="whatsapp">Chat on WhatsApp</a>
+
+    <footer>
+        <p>© 2026 Quick Loan Service</p>
+    </footer>
+
+</div>
+
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <p>Application submitted successfully!</p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
